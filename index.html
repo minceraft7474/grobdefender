@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Download GrobDefender</title>
-  <meta name="description" content="GrobDefender is a lightweight, complete antivirus that guards you computer against malware, and other threats. Give it a try:" />
+  <meta name="description" content="GrobDefender is a lightweight, complete antivirus that guards your computer against malware and other threats. Give it a try:" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -141,7 +141,7 @@
         </p>
 
         <p class="mt-8 text-lg text-[#4a6263] leading-relaxed max-w-2xl mx-auto">
-          GrobDefender is a lightweight, complete antivirus that guards you computer against malware and other threats in real time. Give it a try:
+          GrobDefender is a lightweight, complete antivirus that guards your computer against malware and other threats in real time. Give it a try:
         </p>
 
         <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-5">
@@ -371,12 +371,7 @@
   <footer class="border-t border-[#d8e4e4] bg-white py-12">
     <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-6 text-sm text-[#4a6263]">
       <div class="flex items-center gap-2.5">
-        <div class="w-7 h-7 rounded-lg bg-[#0f3d3e] flex items-center justify-center">
-          <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            <path d="m9 12 2 2 4-4"/>
-          </svg>
-        </div>
+        <img src="GrobDefender logo.png" alt="GrobDefender logo" class="h-7 w-auto rounded-md" />
         <span class="font-semibold text-[#0a2628]">GrobDefender</span>
       </div>
 
@@ -452,9 +447,10 @@
   </div>
 
   <script>
+    // Replace the filenames below if yours are named differently in GitHub Releases
     const DOWNLOAD_URLS = {
-      macos: '',
-      windows: ''
+      macos: 'https://github.com/minceraft7474/grobdefender/releases/latest/download/GrobDefender-macOS.zip',
+      windows: 'https://github.com/minceraft7474/grobdefender/releases/latest/download/GrobDefender-Windows.zip'
     };
 
     document.getElementById('current-year').textContent = new Date().getFullYear();
